@@ -21,7 +21,7 @@ class Main {
 
             while (running) {
                 try {
-                    System.out.println("\n--- LearnTrack Solutions ---");
+                    System.out.println("\n*** LearnTrack Solutions ***");
                     System.out.println("1. Student Management");
                     System.out.println("2. Course Management");
                     System.out.println("3. Enrollment Management");
